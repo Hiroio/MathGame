@@ -1,0 +1,239 @@
+[
+      {
+        "id": 0,
+        "title": "Перший крок",
+        "description": "Пройди 1 рівень на карті",
+        "imageName": "level1",
+        "reward": 100
+      },
+      {
+        "id": 1,
+        "title": "Гарний початок",
+        "description": "Пройди 5 рівнів на карті",
+        "imageName": "level5",
+        "reward": 500
+      },
+      {
+        "id": 2,
+        "title": "Майже фініш",
+        "description": "Пройди 9 рівнів на карті",
+        "imageName": "level9",
+        "reward": 500
+      },
+      {
+        "id": 3,
+        "title": "Чемпіон карти",
+        "description": "Пройди всі 10 рівнів на карті",
+        "imageName": "level10",
+        "reward": 1000
+      },
+      {
+        "id": 4,
+        "title": "Перша зірка",
+        "description": "Зароби 1 зірку",
+        "imageName": "star1",
+        "reward": 100
+      },
+      {
+        "id": 5,
+        "title": "П’ятизірковий початок",
+        "description": "Зароби 5 зірок",
+        "imageName": "star5",
+        "reward": 250
+      },
+      {
+        "id": 6,
+        "title": "Сузір’я",
+        "description": "Зароби 10 зірок",
+        "imageName": "star10",
+        "reward": 500
+      },
+      {
+        "id": 7,
+        "title": "Яскравість",
+        "description": "Зароби 20 зірок",
+        "imageName": "star20",
+        "reward": 500
+      },
+      {
+        "id": 8,
+        "title": "Сяйво",
+        "description": "Зароби 30 зірок",
+        "imageName": "star30",
+        "reward": 500
+      },
+      {
+        "id": 9,
+        "title": "Комета",
+        "description": "Зароби 40 зірок",
+        "imageName": "star40",
+        "reward": 500
+      },
+      {
+        "id": 10,
+        "title": "Всесвіт",
+        "description": "Зароби 50 зірок",
+        "imageName": "star50",
+        "reward": 1000
+      },
+
+
+      {
+        "id": 11,
+        "title": "Початок пригоди",
+        "description": "Награй 30 хвилин",
+        "imageName": "time30min",
+        "reward": 250
+      },
+      {
+        "id": 12,
+        "title": "Одна година гри",
+        "description": "Награй 1 годину",
+        "imageName": "time1h",
+        "reward": 250
+      },
+      {
+        "id": 13,
+        "title": "Дослідник",
+        "description": "Награй 2 години",
+        "imageName": "time2h",
+        "reward": 500
+      },
+      {
+        "id": 14,
+        "title": "Захоплений",
+        "description": "Награй 3 години",
+        "imageName": "time3h",
+        "reward": 500
+      },
+      {
+        "id": 15,
+        "title": "Справжній фан",
+        "description": "Награй 5 годин",
+        "imageName": "time5h",
+        "reward": 500
+      },
+      {
+        "id": 16,
+        "title": "Ігровий ветеран",
+        "description": "Награй 10 годин",
+        "imageName": "time10h",
+        "reward": 500
+      },
+      {
+        "id": 17,
+        "title": "Гуру гейміфікації",
+        "description": "Награй 15 годин",
+        "imageName": "time15h",
+        "reward": 500
+      },
+      {
+        "id": 18,
+        "title": "Легенда",
+        "description": "Награй 20 годин",
+        "imageName": "time20h",
+        "reward": 1000
+      },
+
+      
+      {
+        "id": 19,
+        "title": "Перші кроки у тетрісі",
+        "description": "Набери 10 очок у тетрісі",
+        "imageName": "tetris10",
+        "reward": 100
+      },
+      {
+        "id": 20,
+        "title": "Гравець тетрісу",
+        "description": "Набери 30 очок у тетрісі",
+        "imageName": "tetris50",
+        "reward": 500
+      },
+      {
+        "id": 21,
+        "title": "Майстер блоків",
+        "description": "Набери 60 очок у тетрісі",
+        "imageName": "tetris100",
+        "reward": 500
+      },
+      {
+        "id": 22,
+        "title": "Тетріс-легенда",
+        "description": "Набери 100 очок у тетрісі",
+        "imageName": "tetris200",
+        "reward": 1000
+      },
+      {
+        "id": 23,
+        "title": "Перший матч",
+        "description": "Зіграйте 1 гру у тетрісі",
+        "imageName": "tetris1game",
+        "reward": 100
+      },
+      {
+        "id": 24,
+        "title": "Любитель блоків",
+        "description": "Зіграйте 10 ігор у тетрісі",
+        "imageName": "tetris10games",
+        "reward": 500
+      },
+      {
+        "id": 25,
+        "title": "Тетріс-ветеран",
+        "description": "Зіграйте 50 ігор у тетрісі",
+        "imageName": "tetris50games",
+        "reward": 1000
+      },
+
+      
+      {
+        "id": 26,
+        "title": "Перша перемога",
+        "description": "Переможи 1 суперника в дуелі",
+        "imageName": "duel1",
+        "reward": 100
+      },
+      {
+        "id": 27,
+        "title": "Серія перемог",
+        "description": "Переможи 10 суперників у дуелі",
+        "imageName": "duel10",
+        "reward": 500
+      },
+      {
+        "id": 28,
+        "title": "Гроза суперників",
+        "description": "Переможи 50 суперників у дуелі",
+        "imageName": "duel50",
+        "reward": 1000
+      },
+      {
+      "id": 29,
+      "title": "Легенда дуелей",
+      "description": "Переможи 100 суперників у дуелі",
+      "imageName": "duel100",
+      "reward": 1000
+      },
+      {
+      "id": 30,
+      "title": "Перша атака",
+      "description": "Виконай 1 атаку у дуелі",
+      "imageName": "attack1",
+      "reward": 100
+      },
+      {
+      "id": 31,
+      "title": "Сотня ударів",
+      "description": "Виконай 100 атак у дуелях",
+      "imageName": "attack100",
+      "reward": 500
+      },
+      {
+      "id": 32,
+      "title": "Тисяча ударів",
+      "description": "Виконай 1000 атак у дуелях",
+      "imageName": "attack1000",
+      "reward": 1000
+      }
+  ]
